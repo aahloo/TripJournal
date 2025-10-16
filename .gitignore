@@ -1,7 +1,5 @@
 # Xcode
 .DS_Store
-CLAUDE.MD
-.claude/
 build/
 *.pbxuser
 !default.pbxuser
